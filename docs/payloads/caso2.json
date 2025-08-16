@@ -1,0 +1,30 @@
+{
+  "capacidad": 8000,
+  "objetos": [
+    {
+      "nombre": "Acción_X",
+      "peso": 1000,
+      "ganancia": 800
+    },
+    {
+      "nombre": "Acción_Y",
+      "peso": 2500,
+      "ganancia": 2200
+    },
+    {
+      "nombre": "Acción_Z",
+      "peso": 3000,
+      "ganancia": 2800
+    },
+    {
+      "nombre": "Bono_P",
+      "peso": 4000,
+      "ganancia": 3000
+    },
+    {
+      "nombre": "Bono_Q",
+      "peso": 1500,
+      "ganancia": 1200
+    }
+  ]
+}

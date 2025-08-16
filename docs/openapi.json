@@ -1,0 +1,136 @@
+{
+  "openapi": "3.0.1",
+  "info": {
+    "title": "OpenAPI definition",
+    "version": "v0"
+  },
+  "servers": [
+    {
+      "url": "http://localhost:8080",
+      "description": "Generated server url"
+    }
+  ],
+  "tags": [
+    {
+      "name": "Optimización",
+      "description": "Mochila 0/1 por programación dinámica"
+    }
+  ],
+  "paths": {
+    "/optimizar": {
+      "post": {
+        "tags": [
+          "Optimización"
+        ],
+        "summary": "Optimiza selección de proyectos",
+        "description": "POST /optimizar",
+        "operationId": "optimizar",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/OptimizeInput"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "$ref": "#/components/schemas/OptimizeOutput"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/": {
+      "get": {
+        "tags": [
+          "Optimización"
+        ],
+        "operationId": "root",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "ItemDto": {
+        "required": [
+          "nombre"
+        ],
+        "type": "object",
+        "properties": {
+          "nombre": {
+            "type": "string"
+          },
+          "peso": {
+            "minimum": 0,
+            "type": "integer",
+            "format": "int32"
+          },
+          "ganancia": {
+            "minimum": 0,
+            "type": "integer",
+            "format": "int32"
+          }
+        }
+      },
+      "OptimizeInput": {
+        "required": [
+          "objetos"
+        ],
+        "type": "object",
+        "properties": {
+          "capacidad": {
+            "minimum": 0,
+            "type": "integer",
+            "format": "int32"
+          },
+          "objetos": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/ItemDto"
+            }
+          }
+        }
+      },
+      "OptimizeOutput": {
+        "type": "object",
+        "properties": {
+          "seleccionados": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "ganancia_total": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "peso_total": {
+            "type": "integer",
+            "format": "int32"
+          }
+        }
+      }
+    }
+  }
+}

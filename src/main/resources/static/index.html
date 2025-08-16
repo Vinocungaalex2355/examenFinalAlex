@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Optimización de Portafolio</title>
+    <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<main class="container">
+    <h1>Optimización de Portafolio (Mochila 0/1)</h1>
+
+    <section class="card">
+        <h2>Parámetros</h2>
+        <label>Capacidad (presupuesto total)
+            <input id="capacidad" type="number" min="0" value="10000">
+        </label>
+
+        <h3>Proyectos / Inversiones</h3>
+        <div id="items"></div>
+
+        <div class="row">
+            <button id="add">Agregar proyecto</button>
+            <button id="clear">Limpiar</button>
+            <button id="calc">Calcular</button>
+        </div>
+
+        <div id="error" class="error" hidden></div>
+    </section>
+
+    <section class="card">
+        <h2>Resultados</h2>
+        <div id="resultResumen"></div>
+
+        <table id="resultTable" class="tabla" hidden>
+            <thead>
+            <tr><th>Seleccionados</th><th>Ganancia total</th><th>Peso total</th></tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+
+        <canvas id="chart" width="600" height="300"></canvas>
+        <small>(Gráfico opcional: ganancia por proyecto seleccionado)</small>
+    </section>
+</main>
+
+<script src="/script.js"></script>
+</body>
+</html>

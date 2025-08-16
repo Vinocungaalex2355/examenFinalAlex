@@ -1,0 +1,43 @@
+{
+  "info": {
+    "name": "Optimizer - Portafolio",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_postman_id": "6e4a3b57-7c6a-4d94-9c1f-optimizer-demo"
+  },
+  "item": [
+    {
+      "name": "Optimizar",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/optimizar",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "optimizar"
+          ]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"capacidad\": 10000,\n  \"objetos\": [\n    {\n      \"nombre\": \"A\",\n      \"peso\": 2000,\n      \"ganancia\": 1500\n    },\n    {\n      \"nombre\": \"B\",\n      \"peso\": 4000,\n      \"ganancia\": 3500\n    },\n    {\n      \"nombre\": \"C\",\n      \"peso\": 5000,\n      \"ganancia\": 4000\n    },\n    {\n      \"nombre\": \"D\",\n      \"peso\": 3000,\n      \"ganancia\": 2500\n    }\n  ]\n}"
+        },
+        "description": "Endpoint mochila 0/1. Devuelve selección óptima."
+      },
+      "response": []
+    }
+  ],
+  "event": [],
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:8080"
+    }
+  ]
+}

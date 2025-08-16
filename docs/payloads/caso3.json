@@ -1,0 +1,30 @@
+{
+  "capacidad": 5000,
+  "objetos": [
+    {
+      "nombre": "Cripto_1",
+      "peso": 500,
+      "ganancia": 700
+    },
+    {
+      "nombre": "Cripto_2",
+      "peso": 800,
+      "ganancia": 1000
+    },
+    {
+      "nombre": "ETF_1",
+      "peso": 1500,
+      "ganancia": 1300
+    },
+    {
+      "nombre": "ETF_2",
+      "peso": 2000,
+      "ganancia": 1800
+    },
+    {
+      "nombre": "NFT_Alpha",
+      "peso": 3000,
+      "ganancia": 2500
+    }
+  ]
+}
